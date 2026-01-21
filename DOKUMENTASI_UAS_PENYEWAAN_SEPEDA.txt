@@ -1,0 +1,45 @@
+DOKUMENTASI PROYEK UAS
+Aplikasi Penyewaan Sepeda Online
+
+1. Identitas Proyek (Cover)
+   - Judul Proyek: Aplikasi Penyewaan Sepeda Online
+   - Nama Mahasiswa: [Nama Anda]
+   - Mata Kuliah: [Nama Mata Kuliah]
+   - Dosen Pengampu: [Nama Dosen]
+
+2. Deskripsi Singkat Aplikasi
+   - Gambaran umum aplikasi: Sistem web untuk pemesanan dan penyewaan sepeda secara online.
+   - Masalah yang diselesaikan: Proses penyewaan sepeda yang manual menjadi digital, efisien, dan mudah diakses.
+   - Siapa pengguna aplikasi: Admin (pengelola data sepeda, transaksi, user) dan User (penyewa sepeda, melihat riwayat, dll).
+
+3. Fitur Utama
+   - Registrasi dan login user
+   - Manajemen data sepeda (CRUD)
+   - Manajemen jenis sepeda
+   - Pemesanan dan penyewaan sepeda
+   - Riwayat transaksi penyewaan
+   - Dashboard admin dan user
+   - Hak akses berdasarkan role (admin/user)
+   - Notifikasi status penyewaan
+
+4. Struktur Database
+   - Tabel users: id, name, email, password, role, dll
+   - Tabel jenis_sepedas: id, nama_jenis, deskripsi
+   - Tabel sepedas: id, nama_sepeda, jenis_sepeda_id, status, harga_sewa, dll
+   - Tabel penyewaans: id, user_id, sepeda_id, tanggal_sewa, tanggal_kembali, status, total_biaya
+   - Relasi: User memiliki banyak penyewaan, Sepeda memiliki satu jenis sepeda, Penyewaan terkait satu user dan satu sepeda
+
+5. Teknologi yang Digunakan
+   - Backend: Laravel (PHP)
+   - Frontend: Blade Template, Tailwind CSS
+   - Database: MySQL/MariaDB
+   - Package Manager: Composer, NPM
+   - Testing: Pest, PHPUnit
+   - Lain-lain: Vite, PostCSS
+
+6. Screenshot Aplikasi, Link Demo Proyek, Link Github
+   - Screenshot aplikasi: [tempel screenshot di sini]
+   - Link demo proyek: [isi jika ada]
+   - Link Github: [isi dengan link repo Anda]
+
+Catatan: Silakan copy-paste isi file ini ke Microsoft Word, lalu tambahkan identitas, screenshot, dan link sesuai kebutuhan. Untuk format .docx, Anda bisa menggunakan fitur "Save As" di Word setelah paste, atau gunakan converter online dari .txt/.md ke .docx.
